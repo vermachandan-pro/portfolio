@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* Navbar */
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: #020617;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    background: linear-gradient(45deg, #ff6ec4, #38bdf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Hero */
+#home {
+    text-align: center;
+    padding: 60px;
+}
+
+.hero-img {
+    width: 150px;
+    border-radius: 50%;
+    border: 3px solid #38bdf8;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(45deg, #38bdf8, #4ade80);
+    color: black;
+    border-radius: 25px;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+/* Titles */
+.title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    background: linear-gradient(45deg, #ff6ec4, #7873f5, #38bdf8, #4ade80);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Education */
+.edu-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.edu-card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    width: 260px;
+    text-align: center;
+    border: 1px solid #38bdf8;
+}
+
+.edu-card:hover {
+    transform: scale(1.05);
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.skills-container span {
+    background: #1e293b;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+/* Soft */
+.soft {
+    text-align: center;
+    list-style: none;
+}
+
+/* Projects */
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.project-btn {
+    display: inline-block;
+    margin: 5px;
+    padding: 6px 12px;
+    background: #38bdf8;
+    color: black;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #020617;
+}
